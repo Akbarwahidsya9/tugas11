@@ -1,7 +1,9 @@
 import { Component } from "./componen.js";
+
 export class Navbar extends Component {
   render() {
     const { namaSekolah } = this.props;
+
     return `
     <nav> 
         <h2>${namaSekolah}</h2>
