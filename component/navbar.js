@@ -10,6 +10,7 @@ export class Navbar extends Component {
         <a href="#/home">home</a>
         <a href="#/about">about</a>
         <a href="#/kontak">kontak</a>
+        <a href="#/eskul">eskul</a>
         </nav>`;
   }
 }

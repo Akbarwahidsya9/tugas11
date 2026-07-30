@@ -2,5 +2,5 @@ import { router } from "./router.js";
 
 // router();
 
-window.addEventListener("haschange", router);
+window.addEventListener("hashchange", router);
 window.addEventListener("DOMContentLoaded", router);

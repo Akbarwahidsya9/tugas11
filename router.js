@@ -1,12 +1,14 @@
 import { AboutPage } from "./pages/about.js";
 import { HomePage } from "./pages/home.js";
 import { KontakPage } from "./pages/kontak.js";
+import { EskulPage } from "./pages/eskul.js";
 
 //daftar rute: pemetaan dari path ke class page yang sesuai
 export const routes = {
   "/home": HomePage,
   "/about": AboutPage,
   "/kontak": KontakPage,
+  "/eskul": EskulPage,
 };
 
 export function router() {
